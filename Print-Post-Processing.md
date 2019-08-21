@@ -14,8 +14,19 @@
 8. Lift vat directly up to break seal between LCD and FEP(stops the risk of damaging the FEP).
 9. Place vat into holder(item 8 below).
 10. Set up a plastic funnel with the resin filter funnel(item 7 below) so you can pour the resin back into the container. 
-11. Use the squeegee(item 4 below) to get all the resin tin the funnel. 
-
+11. Use the squeegee(item 4 below) to get all the resin in the funnel. Some people use playing cards but I've found them to scratch the FEP. 
+12. Wipe the outside of the vat but **NOT** the FEP with a paper napkin 
+13. Use a good amount of IPA to clean the vat FEP, let any cured resin stuck to the FEP sit in the IPA. 
+14. Use the scraper that came with the printer to scrap off the cured resin gently, after sitting in the IPA it should just pop off. 
+15. Pour out the IP onto some used napkins, it evaporate rather quickly. 
+16. Use some of the wipes (item 3 below) to clean both sides of the FEP.
+17. Let the FEP and vat dry for a few min. 
+18. Clean all tools with IPA and paper napkins.
+19. Dispose of paper napkins and gloves directly into a bin.
+20. Place plastic container with part in it into ultrasonic cleaning basket, make sure that you keep the lid on the plastic container otherwise the IPA will evaporate to much.
+21. Fill ultrasonic cleaner with water and run for approx 5 min. 
+22. Take the part out of the IPA with some tweezers and let dry. 
+23. Cure part either under UV lamp(item 10 below) or in direct sunlight for 10-15 min. Use a rotating turntable to get an even cure. 
 
 ## Helpful tools
 
@@ -74,3 +85,27 @@ Available from : Auto Paint Store
 **Note:** I designed a simple resin vat holder that keeps the FEP from touching anything.
 
 Available from : [3D Printable STL Files](https://github.com/2017dman/Anycube-Photon-S-Print-Settings/tree/master/Resin%20Vat%20Holder)
+
+### 9. Ultrasonic cleaner.
+
+**NOTE:** You don't have to use an Ultrasonic cleaner but i find that it gives a better result. Make sure it's big enough to fit the Sealed container from item 2 above.
+
+[Available from : Altronics](https://www.altronics.com.au/p/x0109-70w-digital-display-ultrasonic-cleaner-1400ml/)
+
+![70W Ultrasonic Cleaner](https://github.com/2017dman/Anycube-Photon-S-Print-Settings/blob/master/Images/70W%20Ultrasonic%20Cleaner.jpg)
+
+### 10. 405nm UV curing LED lamp.
+
+**Note:** UV curing can be done outside or in a box lined with reflective silver tape and a UV Lamp.
+
+Available from : eBay
+
+![405nm UV Lamp](https://github.com/2017dman/Anycube-Photon-S-Print-Settings/blob/master/Images/405nm%20UV%20Lamp.png)
+
+### 11. Rotating turn table.
+
+**Note:** If you use a rotating turntable with solar panels the UV lamp or sunlight will make it rotate without the use of batteries. On ebay they can be found under "solar rotating jewelry display" they cost no more than $8 AUD.
+
+Available from : eBay
+
+![Solar Rotating Display](https://github.com/2017dman/Anycube-Photon-S-Print-Settings/blob/master/Images/Solar%20Rotating%20Display.jpg)
