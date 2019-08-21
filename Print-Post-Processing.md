@@ -17,7 +17,7 @@
 11. Use the squeegee(item 4 below) to get all the resin tin the funnel. 
 
 
-##Helpful tools
+## Helpful tools
 
 ### 1. Scraper to get print off Print Build Platform. 
 
