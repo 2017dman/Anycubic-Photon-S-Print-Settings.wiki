@@ -1,6 +1,6 @@
 # Welcome to the Anycube-Photon-S-Print-Settings wiki!
 
-Print Settings can be found here: Print settings
+## Printing Slicer Settings: [Slicer Settings Page](https://github.com/2017dman/Anycube-Photon-S-Print-Settings/wiki/Printing-Slicer-Settings)
 
-NOTES:
+### NOTES:
 
