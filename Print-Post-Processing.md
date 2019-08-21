@@ -1,7 +1,7 @@
 # Printed Part Post Processing
 
 **NOTE:**
-* It seems to be allot harder to find exactly what you need for SLA and 3D printing supplies in Australia. As such hopefully this helps someone starting with SLA printing the trouble of going through the trial and error, at least in part.
+* It seems to be allot harder to find exactly what you need for SLA and 3D printing supplies in Australia. As such hopefully this saves someone starting with SLA printing the trouble of going through the trial and error, at least in part.
 
 ## Process
 1. If you have a ventilation system vent post print completion for approx 10-15min.
