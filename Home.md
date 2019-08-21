@@ -2,6 +2,8 @@
 
 ### Printing Slicer Settings: [Slicer Settings Page](https://github.com/2017dman/Anycube-Photon-S-Print-Settings/wiki/Printing-Slicer-Settings)
 
+### Print post processing process: [Post Processing Process](https://github.com/2017dman/Anycube-Photon-S-Print-Settings/wiki/Print-Post-Processing)
+
 ### NOTES:
 
 1. Default firmware is recommended by AnyCube, Newer firmware is not compatible with ChituBox slicer. [ChituBox Website](https://www.chitubox.com/)
