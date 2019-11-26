@@ -4,6 +4,8 @@
 | --- | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | AnyCubic | Green | Basic | 0.05 | 55 | 3 | 5 | 1 | 4 | 3 | 3 |
 | AnyCubic | Black | Basic | 0.05 | 60 | 3 | 8 | 1 | 4 | 3 | 3 |
+| AnyCubic | RED   | Basic | 0.05 | 60 | 3 | 6 | 1 | 4 | 3 | 3 |
+| AnyCubic | Clear | Basic | 0.05 | 60 | 3 | 5 | 1 | 4 | 3 | 3 |
 
 
 ## Settings being tested
