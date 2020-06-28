@@ -12,3 +12,4 @@
 
 | Resin Brand | Resin Colour | Resin Name | Layer Height | Bottom Exp Time | Bottom Layers | Layer Exp Time | Off Time | Z Lift Height | Z Lift Speed | Z Retract Speed |
 | --- | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Nova3D | Grey | NovaStan | 0.05 | 60 | 3 | 8 | 1 | 4 | 3 | 3 |
